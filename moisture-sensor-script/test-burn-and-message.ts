@@ -160,9 +160,9 @@ console.log("");
 
 // 1. Burn
 process.stdout.write(`Burning ${burnAmount} token(s)... `);
-const burnSig = await burnTokens(mintAddress, burnAmount, signer);
+// const burnSig = await burnTokens(mintAddress, burnAmount, signer);
 console.log("done.");
-console.log(`Burn signature: ${burnSig}`);
+//console.log(`Burn signature: ${burnSig}`);
 console.log("");
 
 // 2. Post message

@@ -1,0 +1,12 @@
+{
+  "name": "plant-brain",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "run-tick": "node index.js --run",
+    "install-cron": "node index.js --install-cron"
+  },
+  "dependencies": {
+    "@qvac/sdk": "latest"
+  }
+}
